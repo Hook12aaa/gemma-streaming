@@ -1,0 +1,5 @@
+Explain why the sky is blue in three sentences.
+Write a Python function that reverses a linked list.
+Summarize the plot of Hamlet in one paragraph.
+What is the difference between RAM and an SSD?
+List five prime numbers greater than 100 and explain how you checked one of them.

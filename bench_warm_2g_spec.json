@@ -1,0 +1,33 @@
+{
+  "label": "warm_ssd26_spec4",
+  "regime": "warm",
+  "decode_tps_mean": 34.14001551426947,
+  "footprint_peak": 3331640248,
+  "disk_read_bytes": 1257472,
+  "n_ssd_layers": 26,
+  "zero_frac_mean": null,
+  "runs": [
+    {
+      "n_tokens": 65,
+      "decode_tps": 25.659938666591042
+    },
+    {
+      "n_tokens": 128,
+      "decode_tps": 42.30927434446661
+    },
+    {
+      "n_tokens": 115,
+      "decode_tps": 32.4149664381594
+    },
+    {
+      "n_tokens": 128,
+      "decode_tps": 29.439358753859228
+    },
+    {
+      "n_tokens": 128,
+      "decode_tps": 40.87653936827107
+    }
+  ],
+  "draft_id": "mlx-community/gemma-3-1b-it-qat-4bit",
+  "num_draft": 4
+}

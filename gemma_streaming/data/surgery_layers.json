@@ -1,0 +1,11 @@
+{
+  "default_mode": "ranked",
+  "ranked": [2, 3, 1, 6, 5, 4, 23, 33],
+  "ranked_order": "amenability-descending (gate-negativity fraction, measured on the unmodified model)",
+  "even": [0, 4, 8, 12, 17, 21, 25, 29],
+  "gate": {
+    "verdict": "GATE_VERDICT: RANKED_WINS (ranked-8 kl 0.1664 < even-8 kl 0.2499; tiebreak heldout_nll_delta_rel -0.069 vs +0.049)",
+    "ranked_eval": {"step": 801, "zero_frac_operated_mean": 0.915658712387085, "zero_frac_control_mean": 0.00261408812366426, "heldout_nll": 4.172977500787661, "heldout_nll_delta_rel": -0.0690291979544796, "wikitext_nll": 3.051362787701481, "wikitext_nll_delta_rel": 0.03497562152259658, "kl_vs_original": 0.1663978010416031, "concentration90_operated": 0.828125},
+    "even_eval": {"step": 802, "zero_frac_operated_mean": 0.7956136465072632, "zero_frac_control_mean": 0.011398338712751865, "heldout_nll": 4.70350150422677, "heldout_nll_delta_rel": 0.04932810373067986, "wikitext_nll": 3.218111764493786, "wikitext_nll_delta_rel": 0.0915343259118161, "kl_vs_original": 0.24987473636865615, "concentration90_operated": 0.81875}
+  }
+}
